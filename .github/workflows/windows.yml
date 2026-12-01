@@ -74,7 +74,7 @@ jobs:
       contents: write
       actions: write          # to rebuild the website once the files are attached (as app.yml does for macOS)
     steps:
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: Pianpian-Windows
       - name: Attach to the release
