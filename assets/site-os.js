@@ -57,7 +57,7 @@
     const note = document.getElementById('os-note');
     note.textContent = seen.note;
     note.dataset.fits = seen.fits;
-    note.hidden = false;
+    note.hidden = seen.fits !== false;
     document.querySelectorAll('[data-os-note]').forEach(el => {
       el.textContent = seen.note;
       el.hidden = seen.os !== 'other';

@@ -55,7 +55,6 @@ html[data-site-os="windows"] [data-umami-event="download"]:not([data-os="mac"]) 
 #download { scroll-margin-top:120px; }
 .os-note { margin:14px auto 0; max-width:60ch; font-size:14px; color:var(--fg-2); text-wrap:balance; }
 .os-note[data-fits="false"] { color:var(--fg); }
-.meta { margin-top:14px; font:12.5px var(--mono); color:var(--fg-2); }
 a:focus-visible, summary:focus-visible, button:focus-visible { outline:2px solid var(--red-fg); outline-offset:4px; }
 
 
@@ -249,15 +248,14 @@ footer.site .grow { flex:1; }
       {{WINDOWS:hero}}
       <a class="ghost star" href="https://github.com/{{REPO}}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.83 5.74 6.33.92-4.58 4.47 1.08 6.3L12 17.25l-5.66 2.98 1.08-6.3L2.84 9.46l6.33-.92z"/></svg>Star on GitHub</a>
     </div>
-    <p class="os-note" id="os-note" role="status">Available for Mac and Windows computers. Not available on phones or tablets.</p>
-    <div class="meta">Free and <a href="https://github.com/{{REPO}}">open source</a> · Mac (Apple Silicon) · Windows 11 x64 · <a href="https://hsk1.pianpian.app">Free HSK 1 Workbook →</a></div>
+    <p class="os-note" id="os-note" role="status" hidden>Available for Mac and Windows computers. Not available on phones or tablets.</p>
     <section class="platforms" aria-label="Video sources">
       <ul class="platforms-list">
-        <li><img src="assets/platforms/bilibili.svg" width="36" height="36" alt="Bilibili"></li>
-        <li><img src="assets/platforms/xiaohongshu.svg" width="64" height="36" alt="RedNote / 小红书"></li>
-        <li><img src="assets/platforms/weibo.svg" width="36" height="36" alt="Weibo / 微博"></li>
+        <li><img src="assets/platforms/bilibili.svg" width="28" height="28" alt="Bilibili"></li>
+        <li><img src="assets/platforms/xiaohongshu.svg" width="60" height="23" alt="RedNote / 小红书"></li>
+        <li><img src="assets/platforms/weibo.svg" width="28" height="28" alt="Weibo / 微博"></li>
+        <li class="platforms-local"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M10 9.5 15 12l-5 2.5z" fill="currentColor" stroke="none"/></svg><span>Local video</span></li>
       </ul>
-      <p>or local video</p>
     </section>
   </div>
 

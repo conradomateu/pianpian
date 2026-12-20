@@ -1,6 +1,10 @@
 /* Only sources with successful sample downloads; a short list needs no carousel. */
-.platforms { margin:30px auto 0; text-align:center; color:var(--fg-2); font-size:12px; }
-.platforms p { margin:10px 0 0; }
-.platforms-list { display:flex; align-items:center; justify-content:center; gap:28px; list-style:none; margin:0; padding:0; }
+.platforms { margin:26px auto 0; text-align:center; color:var(--fg-2); font-size:13px; }
+.platforms-list { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:12px 24px; list-style:none; margin:0; padding:0; }
 .platforms-list li { display:flex; align-items:center; justify-content:center; }
-.platforms-list img { object-fit:contain; }
+.platforms-list img { display:block; object-fit:contain; }
+.platforms-local { gap:7px; padding-left:22px; border-left:1px solid var(--line-2); color:var(--fg-2); font:500 13px/1 var(--body); letter-spacing:.005em; }
+.platforms-local svg { flex:none; opacity:.85; }
+@media (max-width:480px) {
+  .platforms-local { border-left:0; padding-left:0; flex-basis:100%; }
+}
