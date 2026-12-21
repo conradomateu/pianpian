@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/conradomateu/pianpian/compare/pianpian-v0.3.3...pianpian-v0.4.0) (2026-12-20)
+
+
+### Features
+
+* **site:** link free HSK 1 interactive workbook (hsk1.pianpian.app) ([b8d9409](https://github.com/conradomateu/pianpian/commit/b8d9409877dab656d06f6db4074e54ba7041d426))
+
 ## [0.3.3](https://github.com/conradomateu/pianpian/compare/pianpian-v0.3.2...pianpian-v0.3.3) (2026-11-18)
 
 
